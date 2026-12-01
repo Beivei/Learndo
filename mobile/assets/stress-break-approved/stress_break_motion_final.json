@@ -1,0 +1,625 @@
+{
+ "units": "artwork px in the 240x240 layer canvas (1 px = 1 dp at the reference size 240 dp); angles in degrees",
+ "keyframe_format": "[t (0..1), scaleX, scaleY, translateX, translateY, rotateDeg, skewXDeg]",
+ "native_transform_order": "translate, rotate, skewX, scale",
+ "easing": {
+  "first_segment": "ease-out",
+  "later_segments": "ease-in-out",
+  "note": "CSS-keyword curves from the prototype; map to the closest native easing"
+ },
+ "reference_sizes_dp": {
+  "ready_object": 188,
+  "playing_object": 208,
+  "shop_object": 116,
+  "popit_bubble_ready_and_shop": 52,
+  "popit_bubble_playing": 56
+ },
+ "objects": {
+  "slime": {
+   "dur": 900,
+   "impactMs": 108,
+   "faceHoldMs": 420,
+   "groups": {
+    "body": {
+     "delay": 0,
+     "kf": [
+      [
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.12,
+       1.3,
+       0.62,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.32,
+       0.82,
+       1.28,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.5,
+       1.12,
+       0.9,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.66,
+       0.95,
+       1.07,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.8,
+       1.03,
+       0.98,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.92,
+       0.99,
+       1.01,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "sh": {
+     "delay": 0,
+     "kf": [
+      [
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.12,
+       1.18,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.32,
+       0.93,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.6,
+       1.05,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  "pancake": {
+   "dur": 820,
+   "impactMs": 290,
+   "faceHoldMs": 520,
+   "groups": {
+    "top": {
+     "delay": 0,
+     "kf": [
+      [
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.25,
+       1,
+       0.95,
+       0,
+       22,
+       0,
+       0
+      ],
+      [
+       0.55,
+       1,
+       1,
+       0,
+       -3,
+       0,
+       0
+      ],
+      [
+       0.75,
+       1,
+       1,
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "l3": {
+     "delay": 40,
+     "kf": [
+      [
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.25,
+       1.02,
+       0.8,
+       0,
+       16,
+       0,
+       0
+      ],
+      [
+       0.55,
+       1,
+       1.05,
+       0,
+       -3,
+       0,
+       0
+      ],
+      [
+       0.75,
+       1,
+       0.99,
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "l2": {
+     "delay": 80,
+     "kf": [
+      [
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.25,
+       1.03,
+       0.82,
+       0,
+       10,
+       0,
+       0
+      ],
+      [
+       0.55,
+       1,
+       1.05,
+       0,
+       -2,
+       0,
+       0
+      ],
+      [
+       0.75,
+       1,
+       0.99,
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "l1": {
+     "delay": 120,
+     "kf": [
+      [
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.25,
+       1.03,
+       0.9,
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0.55,
+       1,
+       1.03,
+       0,
+       -1,
+       0,
+       0
+      ],
+      [
+       0.75,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    },
+    "bt": {
+     "delay": 40,
+     "kf": [
+      [
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.3,
+       1,
+       1,
+       10,
+       2,
+       14,
+       0
+      ],
+      [
+       0.6,
+       1,
+       1,
+       -6,
+       0,
+       -8,
+       0
+      ],
+      [
+       0.85,
+       1,
+       1,
+       2,
+       0,
+       3,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  },
+  "marshmallow": {
+   "dur": 1050,
+   "impactMs": 400,
+   "faceHoldMs": 600,
+   "groups": {
+    "body": {
+     "delay": 0,
+     "kf": [
+      [
+       0,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.38,
+       1.2,
+       0.74,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.72,
+       0.94,
+       1.1,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.9,
+       1.02,
+       0.98,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       1,
+       0,
+       0,
+       0,
+       0
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "popit": {
+  "fifoDepth": 2,
+  "inward": {
+   "durationMs": 260,
+   "scale_keyframes": [
+    [
+     0,
+     1
+    ],
+    [
+     0.4,
+     0.7
+    ],
+    [
+     1,
+     0.86
+    ]
+   ],
+   "easing": "ease-out",
+   "end_state": "inverted (scale 0.86, darker concave art)"
+  },
+  "outward": {
+   "durationMs": 420,
+   "scale_keyframes": [
+    [
+     0,
+     0.86
+    ],
+    [
+     0.35,
+     1.3
+    ],
+    [
+     0.65,
+     0.94
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "easing": "ease-out",
+   "end_state": "raised"
+  },
+  "fifo": "at most 2 inverted bubbles; pressing a 3rd raised bubble restores the oldest; already-inverted taps ignored and do not advance the queue",
+  "min_interval_between_bubble_taps_ms": 60
+ },
+ "face_expressions": {
+  "neutral_to_compressed_crossfade_ms": 70,
+  "hold_ms": {
+   "slime": 420,
+   "pancake": 520,
+   "marshmallow": 600
+  },
+  "compressed_faces": {
+   "slime": "> < eyes with open grin",
+   "pancake": "small surprised o eyes and mouth",
+   "marshmallow": "happy ^ ^ eyes with open grin"
+  },
+  "layers": "<object>_face_neutral and <object>_face_squish, same canvas"
+ },
+ "tap_throttle_ms": {
+  "slime_pancake_marshmallow": 140,
+  "popit_bubble": 60
+ },
+ "plus_one": {
+  "decorative_only": true,
+  "text": "+1",
+  "font": "22dp / weight 800",
+  "color": "theme primary",
+  "spawn": "at tap point, 14 dp above; keyboard activation uses object centre",
+  "max_simultaneous": 3,
+  "full_motion": {
+   "durationMs": 720,
+   "easing": "ease-out",
+   "keyframes": [
+    [
+     0,
+     {
+      "opacity": 0,
+      "scale": 0.6,
+      "translateY": 0
+     }
+    ],
+    [
+     0.16,
+     {
+      "opacity": 1,
+      "scale": 1.18,
+      "translateY": 0
+     }
+    ],
+    [
+     0.32,
+     {
+      "opacity": 1,
+      "scale": 1,
+      "translateY": -14
+     }
+    ],
+    [
+     1,
+     {
+      "opacity": 0,
+      "scale": 1,
+      "translateY": -42
+     }
+    ]
+   ]
+  },
+  "reduced_motion": {
+   "durationMs": 500,
+   "keyframes": [
+    [
+     0,
+     {
+      "opacity": 0
+     }
+    ],
+    [
+     0.25,
+     {
+      "opacity": 1
+     }
+    ],
+    [
+     1,
+     {
+      "opacity": 0
+     }
+    ]
+   ],
+   "no_movement": true
+  },
+  "never": "persisted, accumulated, shown as a total, or tied to points, streaks or rewards"
+ },
+ "reduced_motion_object_feedback": {
+  "all_objects": "brief opacity dip 1 -> 0.8 -> 1 over 300 ms (Pop It bubbles 250 ms); no scale/translate/skew; idle breathing off"
+ },
+ "idle": {
+  "slime_and_marshmallow": "body scale 1 -> 1.014/0.986 -> 1 over 5.5 s, infinite; off under Reduced Motion"
+ },
+ "sound": {
+  "files": "../audio/final/audio_manifest.json",
+  "start_offsets_ms_after_tap": {
+   "slime": 100,
+   "pancake": 190,
+   "marshmallow": 0,
+   "popit_inward": 90,
+   "popit_outward": 70
+  },
+  "relationship": "Offsets are estimates aimed at each animation's compression (Slime impact 108 ms, Pancake layers ~205-325 ms, Marshmallow compression begins at onset, Pop It inward minimum scale at 104 ms, outward release from 0 ms to overshoot at 147 ms). Owner approved by listening in the prototype; verify on device.",
+  "max_concurrent_voices": 3,
+  "prototype_master_gain": 0.7,
+  "stop_fade_ms": 10,
+  "muting": "stop active voices immediately; schedule nothing while disabled",
+  "background": "stop sounds, cancel animations, suspend audio"
+ }
+}

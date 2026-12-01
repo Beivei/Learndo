@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="..\LearnDO.Api\LearnDO.Api.csproj" />
+    <PackageReference Include="xunit.v3" Version="[4.0.2]" PrivateAssets="all" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(LearnDOBuildProfile)' == 'Production'"><Compile Remove="IsolatedStartupTests.cs;IsolatedRegistrationTests.cs;BuildProfileTests.cs;DiscoveryTestStartupTests.cs" /></ItemGroup>
+</Project>

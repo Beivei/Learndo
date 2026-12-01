@@ -1,0 +1,12 @@
+LearnDO original procedural completion sound effects
+
+These six WAV effects and their generator were created for LearnDO with the
+user's explicit approval on October 28, 2026. They use mathematical oscillators
+and envelopes, with no third-party samples, recordings or commercial music.
+
+To the extent possible under law, the creator dedicates these original sound
+effects and the generator to the public domain under CC0 1.0 Universal.
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+The manifest lists each file's format, duration, peak level and SHA256 hash.
+These assets are original demo sound effects, not copies of commercial sounds.

@@ -1,0 +1,6 @@
+<Project>
+  <Target Name="ValidateLearnDOBuildProfile" BeforeTargets="Restore;PrepareForBuild;Publish">
+    <Error Condition="'$(LearnDOBuildProfile)' != 'Isolated' And '$(LearnDOBuildProfile)' != 'Production'" Text="Select exactly LearnDOBuildProfile=Isolated or Production. No deployment is authorized by building." />
+    <Error Condition="'$(MSBuildProjectName)' == 'LearnDO.Api' And '$(LearnDOBuildProfile)' == 'Production' And $([System.String]::Copy('$(DefineConstants)').Contains('LEARNDO_ISOLATED_PREPARATION'))" Text="Refusing a Production output with the isolated compilation symbol. Select a consistent build profile." />
+  </Target>
+</Project>

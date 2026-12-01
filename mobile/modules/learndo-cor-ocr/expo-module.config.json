@@ -1,0 +1,1 @@
+{"platforms":["android"],"android":{"modules":["expo.modules.learndocor.LearnDOCorModule","expo.modules.learndocor.ProfileCropModule","expo.modules.learndocor.GroupAttachmentModule"]}}

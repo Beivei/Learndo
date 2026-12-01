@@ -1,0 +1,14 @@
+{
+  "profiles": {
+    "isolated-unconfigured": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": false,
+      "applicationUrl": "http://127.0.0.1:17445",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "LearnDOIsolated",
+        "DOTNET_ENVIRONMENT": "LearnDOIsolated"
+      }
+    }
+  }
+}

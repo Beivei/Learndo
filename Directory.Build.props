@@ -1,0 +1,15 @@
+<Project>
+  <!-- Safe default. A production build must be selected explicitly; it is never deployed here. -->
+  <PropertyGroup>
+    <LearnDOBuildProfile Condition="'$(LearnDOBuildProfile)' == ''">Isolated</LearnDOBuildProfile>
+    <LearnDOArtifactsRoot Condition="'$(LearnDOArtifactsRoot)' == ''">$(MSBuildThisFileDirectory).artifacts</LearnDOArtifactsRoot>
+    <BaseIntermediateOutputPath>$(LearnDOArtifactsRoot)/obj/$(MSBuildProjectName)/$(LearnDOBuildProfile)/</BaseIntermediateOutputPath>
+    <BaseOutputPath>$(LearnDOArtifactsRoot)/bin/$(MSBuildProjectName)/$(LearnDOBuildProfile)/</BaseOutputPath>
+    <DefaultItemExcludes>$(DefaultItemExcludes);**/obj/**;**/bin/**;**/.artifacts/**</DefaultItemExcludes>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(LearnDOBuildProfile)' == 'Isolated' And ('$(MSBuildProjectName)' == 'LearnDO.Api' Or '$(MSBuildProjectName)' == 'LearnDO.Api.Tests')">
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <NuGetLockFilePath>$(MSBuildProjectDirectory)/packages.Isolated.lock.json</NuGetLockFilePath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildThisFileDirectory)config/LocalDependencies.props" Condition="Exists('$(MSBuildThisFileDirectory)config/LocalDependencies.props')" />
+</Project>

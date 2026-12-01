@@ -1,0 +1,8 @@
+{
+  "Host": "learndo-study.local",
+  "Port": 7443,
+  "Database": "learndo_study",
+  "ServerId": "71a4db73e959445496840dc133bbc142",
+  "ServiceName": "LearnDO-71a4db73",
+  "ServiceType": "_learndo._tcp."
+}

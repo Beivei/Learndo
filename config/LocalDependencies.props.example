@@ -1,0 +1,4 @@
+<Project><PropertyGroup>
+  <!-- Optional PUBLIC installed assembly path, not a credential. No value is active by default. -->
+  <LearnDOProtectedDataAssembly></LearnDOProtectedDataAssembly>
+</PropertyGroup></Project>

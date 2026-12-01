@@ -1,0 +1,13 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=127.0.0.1;Port=3306;Database=learndo_study;User ID=learndo_study;Password=REPLACE_LOCALLY;"
+  },
+  "StudentAuthentication": {
+    "Enabled": false
+  },
+  "StudentEmail": {
+    "Gmail": {
+      "Enabled": false
+    }
+  }
+}

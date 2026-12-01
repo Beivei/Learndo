@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(LearnDOBuildProfile)' == 'Isolated'">
+    <UserSecretsId>learndo-ver062-isolated-20261113</UserSecretsId>
+    <DefineConstants>$(DefineConstants);LEARNDO_ISOLATED_PREPARATION</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(LearnDOBuildProfile)' == 'Production'">
+    <UserSecretsId>learndo-study-local</UserSecretsId>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <NuGetLockFilePath>$(MSBuildProjectDirectory)/packages.Production.lock.json</NuGetLockFilePath>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(LearnDOBuildProfile)' == 'Production'">
+    <PackageReference Include="MySqlConnector" Version="[2.6.1]" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(LearnDOBuildProfile)' == 'Isolated'">
+    <PackageReference Include="MySqlConnector" Version="[2.6.1]" />
+  </ItemGroup>
+  <ItemGroup>
+    <AssemblyMetadata Include="LearnDO.BuildScope" Value="LearnDOIsolated" Condition="'$(LearnDOBuildProfile)' == 'Isolated'" />
+    <AssemblyMetadata Include="LearnDO.BuildScope" Value="Production" Condition="'$(LearnDOBuildProfile)' == 'Production'" />
+    <PackageReference Include="MailKit" Version="4.18.2" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.13" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.0">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Pomelo.EntityFrameworkCore.MySql" Version="9.0.0" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(LearnDOBuildProfile)' == 'Production'">
+    <Content Update="appsettings.DiscoveryTest.json" CopyToOutputDirectory="Never" CopyToPublishDirectory="Never" />
+    <Content Update="appsettings.LearnDOIsolated.json" CopyToOutputDirectory="Never" CopyToPublishDirectory="Never" />
+  </ItemGroup>
+</Project>

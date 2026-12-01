@@ -1,0 +1,66 @@
+{
+  "origin": "Original procedural LearnDO sound effects; user approved October 28, 2026. No third-party samples, recordings or commercial music.",
+  "license": "CC0-1.0",
+  "entries": [
+    {
+      "code": "sound_classic_ding",
+      "file": "sound_classic_ding.wav",
+      "seconds": 0.85,
+      "sampleRate": 44100,
+      "channels": 1,
+      "bitsPerSample": 16,
+      "peak": 0.5354796124820199,
+      "SHA256": "cdb0d3a164befa5d01e61650ffa442ad42a93490e90f0ec2abe8cbda80187fef"
+    },
+    {
+      "code": "sound_bubble_pop",
+      "file": "sound_bubble_pop.wav",
+      "seconds": 0.38,
+      "sampleRate": 44100,
+      "channels": 1,
+      "bitsPerSample": 16,
+      "peak": 0.49923617910030416,
+      "SHA256": "51db2c8c0757631d20f13aac23d3a98df38d753904d4672628447e993bfc383b"
+    },
+    {
+      "code": "sound_gentle_chimes",
+      "file": "sound_gentle_chimes.wav",
+      "seconds": 1.45,
+      "sampleRate": 44100,
+      "channels": 1,
+      "bitsPerSample": 16,
+      "peak": 0.4019943618207297,
+      "SHA256": "4deeda02a4f00436e1f89373f1bd3a1e07ab104e3ec95d76a1d334d07e7d7def"
+    },
+    {
+      "code": "sound_pixel_level_up",
+      "file": "sound_pixel_level_up.wav",
+      "seconds": 0.95,
+      "sampleRate": 44100,
+      "channels": 1,
+      "bitsPerSample": 16,
+      "peak": 0.28859690016435063,
+      "SHA256": "16c02ac7803c339d2fffc6a5b604100b1aa31395bfa080371bdef66e745e54b8"
+    },
+    {
+      "code": "sound_victory_fanfare",
+      "file": "sound_victory_fanfare.wav",
+      "seconds": 1.55,
+      "sampleRate": 44100,
+      "channels": 1,
+      "bitsPerSample": 16,
+      "peak": 0.4636649485227689,
+      "SHA256": "a65a0940ec7181c2a73c9e42b8b2bfbeb706e472c23cbf3a6c6ca44c1106d9dd"
+    },
+    {
+      "code": "sound_cosmic_echo",
+      "file": "sound_cosmic_echo.wav",
+      "seconds": 1.85,
+      "sampleRate": 44100,
+      "channels": 1,
+      "bitsPerSample": 16,
+      "peak": 0.3844148569462421,
+      "SHA256": "1143f4b20265e31ae7f91abdfb46b978a3e26274a8a485c4db248b0da9ddee9a"
+    }
+  ]
+}

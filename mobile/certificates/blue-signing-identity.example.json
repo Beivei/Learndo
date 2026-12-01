@@ -1,0 +1,6 @@
+{
+  "package": "com.learndo.studentdemo",
+  "versionName": "0.1.0",
+  "versionCode": 1,
+  "expectedSignerSHA256": "REPLACE_WITH_YOUR_OWN_SIGNER_SHA256"
+}
